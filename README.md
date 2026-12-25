@@ -12,7 +12,7 @@ Custom leather manufacturer in Sialkot, Pakistan. We make men's & women's leathe
 ## Links
 
 - Website: https://badluckleathers.com/
-- - Shop: https://badluckleathers.shop/
+- Shop: https://badluckleathers.shop/
 - Catalogue: https://badluckleathers.com/catalogue/
 - Book an appointment: https://badluckleathers.com/book-an-appointment/
 - Contact us: https://badluckleathers.com/contact-us/
